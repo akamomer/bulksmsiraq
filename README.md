@@ -1,3 +1,9 @@
+> ⚠️ **This repository is archived and uses the old v3/v4 API.**
+> Use the current **v5 API** instead:
+> - **Examples** (cURL, PHP, Laravel, Node.js, Python, C#, Java, Postman): https://github.com/bulksmsiraq/api-examples
+> - **PHP SDK:** `composer require akamomer/bulksmsiraq-sdk-v5` (https://github.com/akamomer/BulkSMSIraqV5-PHP-SDK)
+> - **Docs:** https://bulksmsiraq.com/docs/
+
 BulkSMSIraq.Com
 
 SMS API
